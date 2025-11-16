@@ -1,0 +1,86 @@
+
+  <!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>globus</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+
+    <div class="header all">
+      <div class="logo">
+        <img src="./img/logo.png" class="logo-img" />
+        <input type="text" placeholder=" Найти товар... " class="logo-input" />
+      </div>
+      <div class="catalog">
+        <button class="catalog-btn" id="catalogToggle">☰ Каталог</button>
+        <ul class="catalog-menu" id="catalogMenu">
+          <li data-category="Все">Все товары</li>
+          <li data-category="Молочные продукты">Молочные продукты</li>
+          <li data-category="Фрукты">Фрукты</li>
+          <li data-category="juise">juise</li>
+          <li data-category="cheaps">cheaps</li>
+        </ul>
+
+        <div class="menu-item">
+          <img src="./img/heart.png" alt="избранное" class="heart" /> <br />
+          <span> Избранное </span>
+        </div>
+        <div class="menu-item">
+          <img src="./img/delivery.png" alt="корзина" class="cart" id="cartBtn" />
+          <br />
+          <span> Корзина </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="product all">
+      <div class="pro">
+        <!-- <div class="pro-card">
+          <img src="./img/milk.png" class="pro-img" />
+          <p class="pro-title">Lorem, ipsum.</p>
+          <span class="pro-price"> 150 сом </span>
+          <span class="pro-gramm"> 150 gr </span>
+          <button class="pro-btn">В корзину</button>
+        </div> -->
+      </div>
+    </div>
+
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-content">
+        <span class="close-cart" id="closeCart"> &times </span>
+        <h2>Ваша корзина</h2>
+        <ul id="cartItems"></ul>
+        <p id="cartTotal">Итого: 0 сом</p>
+      </div>
+    </div>
+
+    <div class="footer all">
+      <h1>
+        Мы рады представить вам наше удобное приложение, <br />
+        которое сделает ваш шопинг еще более приятным. <br />
+        Все, что вам нужно, теперь под рукой!
+      </h1>
+      <div class="footer-bottom">
+        <div class="footer1">
+          <img src="./img/logo.png" class="footer-img" />
+        </div>
+        <div class="footer2">
+          <p>+996 (501) 910660</p>
+        </div>
+        <div class="footer3">
+          <a href=""><img src="./img/in.avif" alt="" /> </a>
+          <a href=""><img src="./img/face.png" alt="" /> </a>
+          <a href=""><img src="./img/whats.avif" alt="" /> </a>
+        </div>
+      </div>
+    </div>
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+  </body>
+
+</html>
